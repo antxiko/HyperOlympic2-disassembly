@@ -19,7 +19,7 @@ cuatro pruebas, tres veces**. Fotografiadas una a una en el emulador
 
 **Sí, pone HURDLERS.** No es cosa de la captura ni de la emulación: la errata
 está en los datos del cartucho, y se puede leer byte a byte. Está contado en
-[Hallazgos](HALLAZGOS.md).
+[Hallazgos](CURIOSIDADES.html).
 
 Igual que en el cartucho hermano, la cuarta prueba se monta encima de la
 primera: las 110 vallas y los 1500 metros comparten la lista de decorados
@@ -88,7 +88,7 @@ no es que el juego vaya lento: es que el reloj cuenta corto. Las marcas de
 clasificación y los récords del mundo están pensados para la máquina japonesa.
 
 Cuidado con leerlo al revés: eso es un **periodo**, no una velocidad. El detalle
-está en [En el emulador](EN-EL-EMULADOR.md).
+está en [En el emulador](POR-DENTRO.html).
 
 ## Dos jugadores, cuadros alternos
 

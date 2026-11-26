@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La música — Hyper Olympic 2 (Konami, 1984)</title>
+<title>{{ page.title }} — Hyper Olympic 2 (Konami, 1984)</title>
 <style>
 :root{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;--linea:#23262e;
   --rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}
@@ -82,32 +82,6 @@ footer{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);
 .galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}
 audio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}
 </style>
-<div class="w"><nav class="top"><a href="index.html">Portada</a><a href="EMPEZAR.html">Empezar</a><a href="EL-JUEGO.html">El juego</a><a href="EL-CARTUCHO.html">El cartucho</a><a href="EL-CODIGO.html">El código</a><a href="LA-MUSICA.html" style=color:var(--tinta)>La música</a><a href="HALLAZGOS.html">Hallazgos</a><a href="EN-EL-EMULADOR.html">En el emulador</a><a href="PREGUNTAS-ABIERTAS.html">Preguntas abiertas</a><a href="COMPARATIVA-TRACK-AND-FIELD.html">vs Track &amp; Field</a><a href="../THE-MUSIC.html" style="margin-left:auto;color:var(--oro)">English</a></nav>
-<h1 id="la-musica">La música</h1>
-<p>Todo lo que suena aquí sale de ejecutar el motor de sonido del cartucho (<code>MUEVE_EL_SONIDO</code>, 0x6C56, y <code>PIDE_UN_SONIDO</code>, 0x6BCE, que le reparte los canales; lo llama la interrupción en 0x404C) en un Z80 emulado, cuadro a cuadro y a 60 por segundo, igual que lo llama el juego. Lo que el motor escribe en el PSG pasa a sonido con un AY-3-8910 (<code>tools/musica.py</code>). Cada MP3 es la pieza entera hasta donde vuelve a empezar, más 8 segundos de la vuelta apagándose; las que no se repiten acaban donde acaba el motor.</p>
-<h2 id="cotejado-con-openmsx">Cotejado con openMSX</h2>
-<p>Las escrituras al PSG se han comparado cuadro a cuadro con las de openMSX (C-BIOS MSX1 japonés). En todos los cuadros el PSG queda igual:</p>
-<ul><li>la música del título (0x9F) entera, 275 cuadros;</li><li>la pista larga 0x88 entera, 1.794 cuadros, con su vuelta.</li></ul>
-<p>El timbre no está cotejado: es el de un AY-3-8910 de manual, no una grabación del emulador. Las sondas están en <code>tools/omsx_psg.tcl</code> y <code>tools/coteja_psg.py</code>.</p>
-<h2 id="como-se-pide-una-pieza">Cómo se pide una pieza</h2>
-<p><code>PIDE_UN_SONIDO</code> recibe el número en A y no suena en la demo. Los efectos van por debajo de 0x81; de 0x81 a 0x95 la música usa dos voces y del 0x96 en adelante tres. Las fichas de los canales están en 0xE162, 0xE16D y 0xE178. Las 0x88 y 0x90 son pistas de la tabla que ninguna rutina pide con un <code>ld a</code>. El motor no escribe el mezclador del PSG: lo deja el arranque, y aquí se parte de su mismo valor, 0xB8. En la primera petición del título el cotejo difiere solo en el canal C, donde aún sonaba algo anterior; en la segunda es igual en los 275 cuadros.</p>
-<h2 id="las-musicas">Las músicas</h2>
-<p><b>La música del título</b> (0x9F)</p>
-<p>Lo pide <code>TITULO_SIN_PARPADEO</code>; dura 4,6 s.</p>
-<audio controls preload="none" src="../audio/musica_9F.mp3?v=6085e1c6"></audio>
-<p><b>Récord nuevo</b> (0x96)</p>
-<p>Lo pide <code>GUARDA_EL_RECORD_NUEVO</code>; dura 4,0 s.</p>
-<audio controls preload="none" src="../audio/musica_96.mp3?v=37ff5580"></audio>
-<p><b>La prueba nueva</b> (0x99)</p>
-<p>Lo pide <code>SUENA_LA_PRUEBA_NUEVA</code>; dura 2,0 s.</p>
-<audio controls preload="none" src="../audio/musica_99.mp3?v=4f4a6ddd"></audio>
-<p><b>El cartel de fin</b> (0x9C)</p>
-<p>Lo pide <code>CARTEL_DE_FIN</code>; dura 3,0 s.</p>
-<audio controls preload="none" src="../audio/musica_9C.mp3?v=e32c0b05"></audio>
-<p><b>Una pista larga de la tabla</b> (0x88)</p>
-<p>Lo pide ninguna llamada directa: está en la tabla de pistas; dura 29,9 s y vuelve a empezar en el segundo 17,1.</p>
-<audio controls preload="none" src="../audio/musica_88.mp3?v=9d241414"></audio>
-<p><b>Otra pista de la tabla</b> (0x90)</p>
-<p>Lo pide ninguna llamada directa: está en la tabla de pistas; dura 8,5 s y vuelve a empezar en el segundo 4,3.</p>
-<audio controls preload="none" src="../audio/musica_90.mp3?v=1e36a5c0"></audio>
-<footer><p><em>Hyper Olympic 2</em> lo publico Konami para MSX; su numero de catalogo es RC-711 y son 16 KB. Todos los derechos sobre el juego siguen siendo de sus titulares. Este trabajo es de preservacion, estudio y documentacion, y la imagen del cartucho no se distribuye.</p></footer></div>
+<div class="w"><nav class="top"><a href="index.html"{% if page.name == "index.md" %} style=color:var(--tinta){% endif %}>Home</a><span style="opacity:.35">|</span><a href="COMPARISON-TRACK-AND-FIELD.html"{% if page.name == "COMPARISON-TRACK-AND-FIELD.md" %} style=color:var(--tinta){% endif %}>The two builds of each cartridge: HYPER OLYMPIC and TRACK &amp; FIELD</a><a href="THE-GAME.html"{% if page.name == "THE-GAME.md" %} style=color:var(--tinta){% endif %}>The game</a><a href="THE-PICTURES.html"{% if page.name == "THE-PICTURES.md" %} style=color:var(--tinta){% endif %}>What the cartridge draws</a><a href="THE-MUSIC.html"{% if page.name == "THE-MUSIC.md" %} style=color:var(--tinta){% endif %}>The music</a><span style="opacity:.35">|</span><a href="CURIOSITIES.html"{% if page.name == "CURIOSITIES.md" %} style=color:var(--tinta){% endif %}>Curiosities</a><span style="opacity:.35">|</span><a href="UNDER-THE-HOOD.html"{% if page.name == "UNDER-THE-HOOD.md" %} style=color:var(--tinta){% endif %}>Under the hood</a><a href="es/{% case page.name %}{% when "COMPARISON-TRACK-AND-FIELD.md" %}COMPARATIVA-TRACK-AND-FIELD.html{% when "THE-GAME.md" %}EL-JUEGO.html{% when "THE-PICTURES.md" %}LAS-IMAGENES.html{% when "THE-MUSIC.md" %}LA-MUSICA.html{% when "CURIOSITIES.md" %}CURIOSIDADES.html{% when "UNDER-THE-HOOD.md" %}POR-DENTRO.html{% else %}index.html{% endcase %}" style="margin-left:auto;color:var(--oro)">Castellano</a></nav>
+{{ content }}
+<footer><p><em>Hyper Olympic 2</em> was published by Konami for the MSX; its catalogue number is RC-711 and it is 16 KB. All rights in the game remain with their holders. This is preservation, study and documentation work, and the cartridge image is not distributed.</p></footer></div>

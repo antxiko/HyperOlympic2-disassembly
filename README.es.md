@@ -68,13 +68,13 @@ cuando este cartucho carga 26.
 
 | | |
 |---|---|
-| [Empezar](docs/es/EMPEZAR.md) | lo que hace falta y que hace cada orden |
+| [Empezar](docs/es/POR-DENTRO.md) | lo que hace falta y que hace cada orden |
 | [El juego](docs/es/EL-JUEGO.md) | cuatro pruebas, doce rondas y una que se puede tirar |
-| [El cartucho](docs/es/EL-CARTUCHO.md) | la cabecera, el mapa de memoria y la pantalla |
-| [El codigo](docs/es/EL-CODIGO.md) | como esta montado el programa, y que vino del hermano |
-| [Hallazgos](docs/es/HALLAZGOS.md) | lo que dice el binario |
-| [En el emulador](docs/es/EN-EL-EMULADOR.md) | lo que se midio, y como repetirlo |
-| [Preguntas abiertas](docs/es/PREGUNTAS-ABIERTAS.md) | lo que queda sin cerrar |
+| [El cartucho](docs/es/POR-DENTRO.md) | la cabecera, el mapa de memoria y la pantalla |
+| [El codigo](docs/es/POR-DENTRO.md) | como esta montado el programa, y que vino del hermano |
+| [Hallazgos](docs/es/CURIOSIDADES.md) | lo que dice el binario |
+| [En el emulador](docs/es/POR-DENTRO.md) | lo que se midio, y como repetirlo |
+| [Preguntas abiertas](docs/es/CURIOSIDADES.md) | lo que queda sin cerrar |
 | [Hyper Olympic contra Track & Field](docs/es/COMPARATIVA-TRACK-AND-FIELD.md) | las dos compilaciones de este cartucho, comparadas |
 
 Ver `AVISO-LEGAL.md`.

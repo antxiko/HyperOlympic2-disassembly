@@ -19,7 +19,7 @@ keys to run and one to jump or throw.
 
 **Yes, it says HURDLERS.** It is not the capture and it is not the emulation:
 the typo is in the cartridge's data, and it can be read byte by byte. It is
-written up in [Findings](FINDINGS.md).
+written up in [Findings](CURIOSITIES.html).
 
 Just as in the sibling cartridge, the fourth event is built on top of the first:
 the 110 hurdles and the 1500 metres share their scenery list (0x655A) and their
@@ -90,7 +90,7 @@ is not that the game runs slow: it is that the clock counts short. The
 qualifying marks and the world records are meant for the Japanese machine.
 
 Careful reading that backwards: it is a **period**, not a **speed**. The detail
-is in [In the emulator](IN-THE-EMULATOR.md).
+is in [In the emulator](UNDER-THE-HOOD.html).
 
 ## Two players, alternating frames
 

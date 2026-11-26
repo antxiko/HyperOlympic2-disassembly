@@ -68,13 +68,13 @@ two comments that said "32 sprites" where this cartridge loads 26.
 
 | | |
 |---|---|
-| [Getting started](docs/GETTING-STARTED.md) | what you need and what each command does |
+| [Getting started](docs/UNDER-THE-HOOD.md) | what you need and what each command does |
 | [The game](docs/THE-GAME.md) | four events, twelve rounds, and one you can knock over |
-| [The cartridge](docs/THE-CARTRIDGE.md) | the header, the memory map and the screen |
-| [The code](docs/THE-CODE.md) | how the program is put together, and what came from the sibling |
-| [Findings](docs/FINDINGS.md) | what the binary says |
-| [In the emulator](docs/IN-THE-EMULATOR.md) | what was measured, and how to repeat it |
-| [Open questions](docs/OPEN-QUESTIONS.md) | what is still not settled |
+| [The cartridge](docs/UNDER-THE-HOOD.md) | the header, the memory map and the screen |
+| [The code](docs/UNDER-THE-HOOD.md) | how the program is put together, and what came from the sibling |
+| [Findings](docs/CURIOSITIES.md) | what the binary says |
+| [In the emulator](docs/UNDER-THE-HOOD.md) | what was measured, and how to repeat it |
+| [Open questions](docs/CURIOSITIES.md) | what is still not settled |
 | [Hyper Olympic vs Track & Field](docs/COMPARISON-TRACK-AND-FIELD.md) | the two builds of this cartridge, compared |
 
 See `LEGAL-NOTICE.md`.
